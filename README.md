@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0164-maximum-gap) |
+| [0169-majority-element](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0242-valid-anagram) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0198-house-robber) |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0146-lru-cache) |
 | [0166-fraction-to-recurring-decimal](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0166-fraction-to-recurring-decimal) |
+| [0169-majority-element](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0187-repeated-dna-sequences) |
 | [0208-implement-trie-prefix-tree](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0242-valid-anagram) |
@@ -171,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0215-kth-largest-element-in-an-array) |
@@ -183,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
@@ -720,4 +725,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0209-minimum-size-subarray-sum) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
