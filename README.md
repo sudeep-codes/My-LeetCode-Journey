@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0166-fraction-to-recurring-decimal](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0166-fraction-to-recurring-decimal) |
 | [0169-majority-element](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0187-repeated-dna-sequences) |
+| [0205-isomorphic-strings](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0208-implement-trie-prefix-tree) |
 | [0219-contains-duplicate-ii](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0242-valid-anagram) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0179-largest-number) |
 | [0187-repeated-dna-sequences](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0187-repeated-dna-sequences) |
+| [0205-isomorphic-strings](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0242-valid-anagram](https://github.com/sudeep-codes/My-LeetCode-Journey/tree/master/0242-valid-anagram) |
